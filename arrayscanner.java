@@ -8,9 +8,9 @@ public class arrayscanner {
 
         Scanner sc = new Scanner(System.in);
 
-        int[] numbers = new int[5];
+        int[] numbers = new int[67];
 
-        System.out.println("Enter 5 numbers:");
+        System.out.println("Enter 67 numbers:");
 
         for (int i = 0; i < numbers.length; i++) {
             numbers[i] = sc.nextInt();
