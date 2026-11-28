@@ -3,7 +3,7 @@ public class sopping {
 
         String product = "Makhana";
         int quantity = 5;
-        double price = 200.50;
+        double price = 200050;
         double total = quantity * price;
 
         System.out.println("Product: " + product);
