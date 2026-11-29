@@ -1,7 +1,7 @@
 public class arrayq1 {
     public static void main(String[] args) {
 
-        int[] arr = {40, 10, 50, 20, 30};
+        int[] arr = {80, 10, 50, 20, 30};
 
         int min = arr[0];
 
