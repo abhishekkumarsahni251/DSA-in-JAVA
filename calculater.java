@@ -2,7 +2,7 @@ public class calculater {
     public static void main(String[] args) {
 
         int a = 20;
-        int b = 10;
+        int b = 100;
         int choice = 1;
 
         switch (choice) {
