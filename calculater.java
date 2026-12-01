@@ -1,7 +1,7 @@
 public class calculater {
     public static void main(String[] args) {
 
-        int a = 20;
+        int a = 230;
         int b = 100;
         int choice = 1;
 
