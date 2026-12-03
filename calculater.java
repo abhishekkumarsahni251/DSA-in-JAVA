@@ -1,8 +1,8 @@
 public class calculater {
     public static void main(String[] args) {
 
-        int a = 230;
-        int b = 100;
+        int a = 30;
+        int b = 10;
         int choice = 1;
 
         switch (choice) {
