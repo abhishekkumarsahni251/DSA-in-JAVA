@@ -1,7 +1,7 @@
 public class condition {
     
     public static void main(String[] args) {
-        int number = 21;
+        int number = 201;
 
         if (number % 2 == 0) {
             System.out.println("Even Number");
