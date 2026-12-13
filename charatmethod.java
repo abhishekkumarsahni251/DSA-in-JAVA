@@ -1,7 +1,7 @@
 public class charatmethod {
     public static void main(String[] args) {
 
-        String name = "ak sahni kjl";
+        String name = "ak kjl";
 
         System.out.println(name.charAt(0));
         System.out.println(name.charAt(1));
