@@ -1,7 +1,7 @@
 public class assinment {
     public static void main(String[] args) {
 
-        int a = 20;
+        int a = 920;
 
         a += 5;
         System.out.println(a);
